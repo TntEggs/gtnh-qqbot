@@ -5,6 +5,8 @@
 [![License](https://img.shields.io/badge/License-Code%20MIT%20%2B%20Data%20Layers-yellow)](DATA-LICENSE.md)
 [![Status](https://img.shields.io/badge/Status-Research%20Prototype-orange)](MODEL_CARD.md)
 
+**创作者 / Creators**：TntEggs（人类维护者）；DeepSeek（Vibe Coding AI 模型后端与大模型协作创作者）；OpenAI Codex（AI 编码代理）。完整署名和职责边界见 [AUTHORS.md](AUTHORS.md)。
+
 > **重要说明：这是 Vibe Coding 项目。** 代码、测试和文档大量由 AI 编码代理在
 > 人类审查下生成；可能存在遗漏、错误或第三方许可风险。请先阅读
 > [MODEL_CARD.md](MODEL_CARD.md) 中的能力上限、能力下限和已知具体问题。

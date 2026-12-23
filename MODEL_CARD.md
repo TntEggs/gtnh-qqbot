@@ -34,6 +34,7 @@ pipeline_tag: text-generation
 |---|---|
 | 当前默认模型 | `Qwen/Qwen2.5-1.5B-Instruct` + 单 LoRA `adapters/gtnh` |
 | 模型版本 | v12 单模型基线 |
+| 创作者 / Creators | TntEggs（人类维护者）；DeepSeek（Vibe Coding AI 模型后端/协作创作者）；OpenAI Codex（AI 编码代理）。详见 `AUTHORS.md` |
 | 底座许可 | Apache License 2.0（由上游仓库分发） |
 | 项目适配器许可 | 非商业研究、学习和个人使用；受 `DATA-LICENSE.md` 约束，不等同于 MIT |
 | 代码许可 | 原创代码、脚本和测试为 MIT；第三方数据不适用 MIT |

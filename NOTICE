@@ -9,6 +9,15 @@ documentation, tests, prompts, and generated data-processing scripts was
 produced with AI coding agents under human direction, review, and acceptance
 testing. The project does not claim that every line was written manually.
 
+Creators and AI collaborators
+-----------------------------
+
+The human maintainer is TntEggs. DeepSeek is credited as the AI model backend
+and Vibe Coding collaborator; OpenAI Codex is credited as the AI coding agent
+that assisted implementation, tests, and documentation. Listing AI tools as
+collaborators is a transparent development disclosure and does not imply that
+they are legal copyright holders or that they endorse this project.
+
 License scope
 -------------
 
