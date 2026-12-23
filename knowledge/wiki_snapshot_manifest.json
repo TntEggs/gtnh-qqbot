@@ -1,0 +1,11 @@
+{
+  "schema": "gtnh_wiki_snapshot.v1",
+  "created_at": "2026-12-03T07:35:06+00:00",
+  "source": "https://wiki.gtnewhorizons.com/w/api.php",
+  "source_method": "validated_browser_session",
+  "batch_dir": ".cache\\wiki_snapshot_batches",
+  "unique_pages": 992,
+  "duplicate_pages_skipped": 0,
+  "bytes": 15027755,
+  "sha256": "0b308817b65192351981298f5e0ff2a98696c7c7368a481de4a696c623d2b390"
+}

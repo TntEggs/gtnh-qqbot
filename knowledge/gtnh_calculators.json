@@ -1,0 +1,312 @@
+{
+  "schema": "gtnh_calculator_registry.v1",
+  "version": "2.9",
+  "updated": "2026-12-04",
+  "calculators": [
+    {
+      "id": "ebf_overclock",
+      "name": "EBF 炉温与超频计算",
+      "kind": "local_deterministic",
+      "aliases": [
+        "EBF耗时",
+        "EBF速度",
+        "EBF超频",
+        "工业高炉耗时",
+        "工业高炉炉温",
+        "高炉超频计算"
+      ],
+      "url": "",
+      "use_when": "已知配方电压、EU/t、原始耗时、炉温、线圈和能源仓，计算完美/有损超频后的耗时与耗电。",
+      "inputs": [
+        "配方电压等级",
+        "配方 EU/t",
+        "原始耗时",
+        "配方炉温 K",
+        "线圈等级",
+        "能源仓等级与数量"
+      ],
+      "caveat": "线圈先满足炉温门槛；普通超频会增加每级功率，参数不全时不猜。",
+      "source": "knowledge/gtnh_quick_facts.json + docs/gtnh-2.9.0-large-machines-mechanics.md"
+    },
+    {
+      "id": "machine_throughput",
+      "name": "机器产速计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "机器产速计算器",
+        "机器速度计算器",
+        "产速计算器",
+        "机器产速",
+        "超频耗时计算器",
+        "机器超频计算",
+        "机器产出速度"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/机器产速计算器",
+      "use_when": "计算一台机器在超频、并行、能量减免和速度加成后的耗时、功率与每秒产量。",
+      "inputs": [
+        "能源仓等级与电流",
+        "配方原始功率与耗时",
+        "机器专属升级",
+        "并行数"
+      ],
+      "caveat": "适用于 GTNH 2.9.0；机器专属机制以页面选项为准。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "parallel_throughput",
+      "name": "并行和产速计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "并行和产速计算器",
+        "并行计算器",
+        "并行产速",
+        "并行产速",
+        "并行上限计算",
+        "并行吞吐计算"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/并行和产速计算器",
+      "use_when": "计算并行数量与理论产速；超频耗时转到机器产速计算器。",
+      "inputs": [
+        "机器并行参数",
+        "配方耗时",
+        "目标吞吐"
+      ],
+      "caveat": "该页强调并行；包含超频耗时的完整计算应使用机器产速计算器。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "gtnh_planner",
+      "name": "GTNH Planner 2.9",
+      "kind": "external_planner",
+      "aliases": [
+        "GTNH Planner",
+        "GTNH Factory Planner",
+        "GTNH工厂规划器",
+        "配方流程图",
+        "产线规划器",
+        "产线配平计算器"
+      ],
+      "url": "https://gtnhplanner.com/",
+      "use_when": "规划跨机器配方链、资源流、功率流和产线配平。",
+      "inputs": [
+        "目标产物",
+        "每周期需求",
+        "选定配方"
+      ],
+      "caveat": "GTNH 2.9 流程规划入口；界面目前以英文为主。",
+      "source": "GTNH Wiki 工艺流程 page"
+    },
+    {
+      "id": "gtnh_calc_legacy",
+      "name": "GTNH Calculator 2.8",
+      "kind": "external_planner",
+      "aliases": [
+        "GTNH Calculator",
+        "GTNH旧版产线计算器",
+        "gtnh-calc"
+      ],
+      "url": "https://shadowtheage.github.io/gtnh/",
+      "use_when": "设计 GTNH 2.8 的配方列表与产线配速。",
+      "inputs": [
+        "配方列表",
+        "目标产物",
+        "目标产速"
+      ],
+      "caveat": "这是 2.8 时代入口；2.9 优先使用 GTNH Planner。",
+      "source": "GTNH Chinese Wiki 工艺流程 page"
+    },
+    {
+      "id": "power_planner",
+      "name": "GTNH Power Planner 2.9",
+      "kind": "spreadsheet",
+      "aliases": [
+        "Power Planner",
+        "GTNH Power Planner",
+        "发电规划表",
+        "发电计算表",
+        "涡轮功率计算"
+      ],
+      "url": "https://docs.google.com/spreadsheets/d/1KDitUw4xMIhlRBaEzPe62n_0hlhH37H9E1voBPCXKN4/edit?usp=sharing",
+      "use_when": "比较 GTNH 2.9 发电机、锅炉、涡轮和多方块发电设备的功率与燃料消耗。",
+      "inputs": [
+        "发电设备",
+        "燃料或蒸汽参数",
+        "涡轮材质与转子"
+      ],
+      "caveat": "版本和表格页签需与当前 GTNH 2.9 配置一致。",
+      "source": "knowledge/wiki_snapshot.jsonl"
+    },
+    {
+      "id": "lhc_calculator",
+      "name": "GTNH LHC Calculator 2.9",
+      "kind": "spreadsheet",
+      "aliases": [
+        "LHC计算器",
+        "LHC Calculator",
+        "大型强子对撞机计算器",
+        "束流计算表"
+      ],
+      "url": "https://docs.google.com/spreadsheets/d/1u1EMrgyq8a-ERwePJya9RV7tV1z92mj2fResiQg7JIg/edit?usp=sharing",
+      "use_when": "计算大型强子对撞机、粒子束能量、LINAC 长度与目标产物。",
+      "inputs": [
+        "粒子与目标",
+        "输入能量或速度",
+        "机器分组"
+      ],
+      "caveat": "GTNH 2.9 束流机制变化较快，以当前页面和表格版本为准。",
+      "source": "knowledge/wiki_snapshot.jsonl"
+    },
+    {
+      "id": "beam_calculator",
+      "name": "束流通用计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "束流通用计算器",
+        "束流计算器",
+        "粒子物理线计算器",
+        "束流蚀刻计算"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/束流通用计算器",
+      "use_when": "计算束流蚀刻线、粒子物理线和大型强子对撞机配置。",
+      "inputs": [
+        "机器配置",
+        "晶圆",
+        "粒子与配方"
+      ],
+      "caveat": "页面标注适用于 2.9.0-beta-3，不适用于 2.9.0-beta-2 及更早版本。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "aal_calculator",
+      "name": "AAL Calculator",
+      "kind": "external_calculator",
+      "aliases": [
+        "AAL计算器",
+        "AAL Calculator",
+        "高级装配线计算器",
+        "AAL能耗计算"
+      ],
+      "url": "https://www.desmos.com/calculator/h9ukny27ug",
+      "use_when": "核对高级装配线切片并行、基础 EU/t、激光超频和能源仓升级临界点。",
+      "inputs": [
+        "配方电压与 EU/t",
+        "固体原料切片数",
+        "能源仓等级与电流"
+      ],
+      "caveat": "AAL 不能像普通装配线一样跨级；激光超频与普通有损超频缩放不同。",
+      "source": "knowledge/wiki_snapshot.jsonl Advanced Assembly Line"
+    },
+    {
+      "id": "pollution_calculator",
+      "name": "污染模拟计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "污染模拟计算器",
+        "污染计算器",
+        "污染模拟器",
+        "区块污染计算"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/污染模拟计算器",
+      "use_when": "模拟区块污染扩散、自然消散、净化机覆盖和平衡状态。",
+      "inputs": [
+        "区块污染源",
+        "净化量",
+        "地图范围"
+      ],
+      "caveat": "适用于 GTNH 2.9.0；仓室等级与清理范围以页面规则为准。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "neutron_calculator",
+      "name": "RecipeCalculator/中子",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "中子计算器",
+        "中子配方计算器",
+        "RecipeCalculator中子"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/RecipeCalculator%2F中子",
+      "use_when": "计算中子配方及其材料链。",
+      "inputs": [
+        "目标中子产物",
+        "配方数量"
+      ],
+      "caveat": "具体配方和版本以页面数据为准。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "recipe_calculator",
+      "name": "工艺流程计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "工艺流程计算器",
+        "RecipeCalculator",
+        "配方计算器",
+        "材料总成本计算器"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/工艺流程计算器",
+      "use_when": "查看配方材料树与总材料成本。",
+      "inputs": [
+        "目标物品",
+        "目标数量"
+      ],
+      "caveat": "复杂产线的机器配速应改用 GTNH Planner 或机器产速计算器。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "industrial_butchery",
+      "name": "工业屠宰场产物计算器",
+      "kind": "wiki_calculator",
+      "aliases": [
+        "工业屠宰场产物计算器",
+        "屠宰场产物计算器"
+      ],
+      "url": "https://gtnh.huijiwiki.com/wiki/工业屠宰场产物计算器",
+      "use_when": "计算工业屠宰场的动物产物与期望输出。",
+      "inputs": [
+        "动物种类",
+        "数量"
+      ],
+      "caveat": "概率与版本以 Wiki 数据为准。",
+      "source": "knowledge/wiki_zh_snapshot.jsonl"
+    },
+    {
+      "id": "reactor_planner",
+      "name": "GTNH IC2 Reactor Planner",
+      "kind": "external_planner",
+      "aliases": [
+        "IC2反应堆规划器",
+        "反应堆规划器",
+        "Reactor Planner",
+        "核反应堆计算器"
+      ],
+      "url": "https://github.com/GTNewHorizons/Ic2ExpReactorPlanner/releases",
+      "use_when": "设计并验证 IC2、流体与真空反应堆布局。",
+      "inputs": [
+        "反应堆类型",
+        "燃料棒",
+        "冷却组件"
+      ],
+      "caveat": "独立 Java 程序，先验证布局再接入实际基地。",
+      "source": "knowledge/wiki_snapshot.jsonl"
+    },
+    {
+      "id": "just_enough_calculation",
+      "name": "Just Enough Calculation",
+      "kind": "in_game_tool",
+      "aliases": [
+        "Just Enough Calculation",
+        "JEC",
+        "NEI材料计算"
+      ],
+      "url": "https://github.com/GTNewHorizons/JustEnoughCalculation/releases/latest",
+      "use_when": "在游戏内保存配方并计算总材料成本。",
+      "inputs": [
+        "目标配方",
+        "目标数量"
+      ],
+      "caveat": "客户端工具，不替代实时库存或机器控制器状态。",
+      "source": "knowledge/wiki_snapshot.jsonl"
+    }
+  ]
+}

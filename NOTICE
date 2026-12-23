@@ -1,0 +1,50 @@
+GTNH QQ Bot
+Copyright (c) 2026 Tnt_Eggs
+
+Development disclosure
+----------------------
+
+This is a Vibe Coding project. A substantial part of the source code,
+documentation, tests, prompts, and generated data-processing scripts was
+produced with AI coding agents under human direction, review, and acceptance
+testing. The project does not claim that every line was written manually.
+
+License scope
+-------------
+
+This is a layered-license repository. The MIT license in LICENSE applies to
+the project's original software, scripts, tests, and original documentation.
+It does not relicense third-party Wiki content, game localization names,
+datasets containing third-party material, base models, or trained adapters.
+
+Third-party materials include:
+
+* GTNH English Wiki content: CC BY-SA 4.0 unless the source page states
+  otherwise.
+* GTNH Chinese Wiki content: mixed licensing, including CC BY-NC-SA 3.0 for
+  Chinese-original and MCMOD-derived content and CC BY-SA 3.0 for some
+  English-derived content.
+* GTNH game, mod-pack, and localization names: governed by the applicable
+  project, mod, and pack licenses.
+* Qwen base models: Apache License 2.0. Base-model weights are downloaded
+  separately and are not relicensed by this project.
+
+The authoritative source-specific terms, attribution requirements, and
+redistribution guidance are documented in DATA-LICENSE.md. Source page
+licenses and manifests take precedence over this summary when they conflict.
+
+Acknowledgements
+----------------
+
+The GTNH modpack team, GTNH Wiki editors, data contributors, Qwen team,
+open-source software maintainers, community testers, and Vibe Coding tool
+authors are acknowledged in ACKNOWLEDGEMENTS.md. Appearing in that file does
+not imply endorsement of this project.
+
+No warranty
+-----------
+
+The code, data indexes, and model adapters are provided without warranty.
+They are research and educational artifacts, not legal advice or a guarantee
+that generated answers are accurate.
+

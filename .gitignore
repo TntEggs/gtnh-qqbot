@@ -1,0 +1,39 @@
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data and databases
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Tool and package caches
+.cache/
+node_modules/
+
+# External reference checkouts
+.codex/reference/
+
+# Generated packages and reports
+dist/
+outputs/
+
+# Model weights and training artifacts
+models/**
+!models/README.md
+!models/*.metrics.json
+
+# Privacy-sensitive and generated datasets
+datasets/
+
+# Logs
+*.log

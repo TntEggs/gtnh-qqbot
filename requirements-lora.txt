@@ -1,0 +1,8 @@
+accelerate>=1.10,<2
+bitsandbytes>=0.48,<1
+huggingface_hub>=0.34,<2
+modelscope>=1.40,<2
+peft>=0.17,<1
+safetensors>=0.5,<1
+torch>=2.6,<3
+transformers>=4.55,<5

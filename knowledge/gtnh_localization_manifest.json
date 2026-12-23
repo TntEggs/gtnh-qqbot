@@ -1,0 +1,11 @@
+{
+  "schema": "gtnh_localization.v1",
+  "created_at": "2026-12-03T14:34:45+00:00",
+  "game_dir": "F:\\Minecraft\\externalgames\\.minecraft\\versions\\GT New Horizons 2.9.0b2",
+  "archive": null,
+  "loose_pairs_added": 3049,
+  "jar_pairs_added": 40056,
+  "unique_pairs": 43118,
+  "bytes": 8040467,
+  "sha256": "76901dd0aa2b62295df1e281cae6338fdece290be1f07ec267d0d102053f534b"
+}

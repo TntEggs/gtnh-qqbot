@@ -1,0 +1,11 @@
+{
+  "schema": "gtnh_wiki_snapshot.v1",
+  "created_at": "2026-12-03T07:35:08+00:00",
+  "source": "https://gtnh.huijiwiki.com/api.php",
+  "source_method": "validated_browser_session",
+  "batch_dir": ".cache\\wiki_zh_snapshot_batches",
+  "unique_pages": 5751,
+  "duplicate_pages_skipped": 0,
+  "bytes": 36425490,
+  "sha256": "db78180fce1515e980ac4d2fc89a36912046e423987f0ccb082e20f609136b17"
+}

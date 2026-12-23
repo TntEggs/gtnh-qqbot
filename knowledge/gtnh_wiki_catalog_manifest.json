@@ -1,0 +1,67 @@
+{
+  "schema": "gtnh_wiki_catalog.v1",
+  "created_at": "2026-12-03T19:47:44+00:00",
+  "raw_pages": 6743,
+  "structured_entities": 3320,
+  "entity_kinds": {
+    "achievement": 22,
+    "dimension": 45,
+    "entity": 211,
+    "item": 1266,
+    "material": 996,
+    "mod": 2,
+    "multiblock": 586,
+    "quest": 47,
+    "study": 27,
+    "version": 118
+  },
+  "multiblocks": 586,
+  "multiblocks_with_block_data": 567,
+  "block_component_records": 4955,
+  "alias_records": 8123,
+  "unique_alias_normalized": 7432,
+  "ambiguous_alias_normalized": 45,
+  "sources": [
+    {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/wiki_zh_snapshot.jsonl",
+      "language": "zh",
+      "pages": 5751
+    },
+    {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/wiki_snapshot.jsonl",
+      "language": "en",
+      "pages": 992
+    }
+  ],
+  "licenses": {
+    "en": "CC BY-SA 4.0 unless otherwise noted",
+    "zh": "Mixed: Chinese-original content CC BY-NC-SA 3.0; English-derived content CC BY-SA 3.0; MCMOD-derived content CC BY-NC-SA 3.0"
+  },
+  "outputs": {
+    "entities": {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/gtnh_wiki_entities.jsonl",
+      "bytes": 5948726,
+      "sha256": "642f1d3418e4e871c9c213f9b2ef8d9730dd0245a170f0b698e0d0d48786034f"
+    },
+    "multiblocks": {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/gtnh_wiki_multiblocks.jsonl",
+      "bytes": 3545504,
+      "sha256": "8b3b28627bdee3b56cfef87cd7cdeef574b816119c3202927e49fe7f0f35abc1"
+    },
+    "aliases": {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/gtnh_wiki_aliases.jsonl",
+      "bytes": 3867293,
+      "sha256": "4f24b82da6d3a17377d2ddf77d78ce427ff07d31b023171861fcaa8fb522f075"
+    },
+    "multiblocks_csv": {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/gtnh_wiki_multiblocks.csv",
+      "bytes": 224309,
+      "sha256": "7c8b2c21a5bfd4dbeff448c757bee4ed4b98d673fb601542d0ec81ecf816fcb7"
+    },
+    "aliases_csv": {
+      "path": "C:/Users/REDACTED_LOCAL_USER/Documents/ChatGPT/GTNH QQBot/knowledge/gtnh_wiki_aliases.csv",
+      "bytes": 2094705,
+      "sha256": "6a7629288f4a13ffed30a061c3cf285299e9fec1a63d35f1acba3d035d496713"
+    }
+  }
+}
