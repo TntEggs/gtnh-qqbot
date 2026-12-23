@@ -19,6 +19,7 @@
 > [v0.1.0 Release](https://github.com/TntEggs/gtnh-qqbot/releases/tag/v0.1.0)
 > 单独发布，不进入 Git 历史；其许可为非商业研究、学习和个人使用，底座
 > `Qwen/Qwen2.5-1.5B-Instruct` 仍需从上游另行下载。
+> Hugging Face 模型仓库：https://huggingface.co/TntEggs/gtnh-qqbot-unified-1.5b-v1
 
 ================================================================================
 GTNH Quest Diagnosis Bot

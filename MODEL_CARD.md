@@ -40,7 +40,7 @@ pipeline_tag: text-generation
 | 代码许可 | 原创代码、脚本和测试为 MIT；第三方数据不适用 MIT |
 | 训练/知识范围 | GTNH 2.9.0 / 2.9.0b2 时期的中英文 Wiki 快照与结构化索引 |
 | 默认运行方式 | 本地模拟器 / mock；不连接真实 QQ，不执行 AE 或游戏写操作 |
-| 权重是否在本发布中 | Git 树不含权重；v12 LoRA 约 73.9 MB 通过 [v0.1.0 Release](https://github.com/TntEggs/gtnh-qqbot/releases/tag/v0.1.0) 单独发布；底座约 3.09 GB 不重分发 |
+| 权重是否在本发布中 | Git 树不含权重；v12 LoRA 约 73.9 MB 通过 [v0.1.0 Release](https://github.com/TntEggs/gtnh-qqbot/releases/tag/v0.1.0) 和 [Hugging Face 模型仓库](https://huggingface.co/TntEggs/gtnh-qqbot-unified-1.5b-v1) 分发；底座约 3.09 GB 不重分发 |
 | 大型知识快照是否在本发布中 | **否**：完整 JSONL/CSV 快照见第 4 节缺失清单 |
 
 > 本仓库是可复现的**源码 + 模型卡 + 发布边界**；LoRA 通过 GitHub Release
