@@ -39,12 +39,13 @@ pipeline_tag: text-generation
 | 代码许可 | 原创代码、脚本和测试为 MIT；第三方数据不适用 MIT |
 | 训练/知识范围 | GTNH 2.9.0 / 2.9.0b2 时期的中英文 Wiki 快照与结构化索引 |
 | 默认运行方式 | 本地模拟器 / mock；不连接真实 QQ，不执行 AE 或游戏写操作 |
-| 权重是否在本发布中 | **否**：底座约 3.09 GB、LoRA 约 73.9 MB，未随此 bundle 分发 |
+| 权重是否在本发布中 | Git 树不含权重；v12 LoRA 约 73.9 MB 通过 [v0.1.0 Release](https://github.com/TntEggs/gtnh-qqbot/releases/tag/v0.1.0) 单独发布；底座约 3.09 GB 不重分发 |
 | 大型知识快照是否在本发布中 | **否**：完整 JSONL/CSV 快照见第 4 节缺失清单 |
 
-> 本仓库是可复现的**源码 + 模型卡 + 发布边界**，不是开箱即用的权重包。没有
-> 底座模型、LoRA 权重和大型知识快照时，只能做静态阅读、脚本分析和 mock 测试，
-> 不能宣称模型已经可推理。
+> 本仓库是可复现的**源码 + 模型卡 + 发布边界**；LoRA 通过 GitHub Release
+> 资产单独分发，底座权重和大型知识快照仍不在 Git 中。没有底座模型、大型知识
+> 快照和运行依赖时，只能做静态阅读、脚本分析和 mock 测试，不能宣称模型已经
+> 可完整推理。
 
 ## 2. 能力上限（模型和系统被设计用来做什么）
 
@@ -91,15 +92,17 @@ pipeline_tag: text-generation
 
 ## 4. 已知具体问题（发布时如实记录）
 
-### 4.1 发布包不包含模型权重
+### 4.1 Git 树不包含模型权重，LoRA 通过 Release 单独发布
 
-Bundle 明确说明权重因体积和分布原因留在另一台模型电脑，未嵌入 ZIP：
+Bundle 明确说明权重因体积和分布原因留在另一台模型电脑，未嵌入 ZIP；发布整理
+时已将用户提供的 v12 LoRA 作为 `v0.1.0` Release 资产上传，不写入 Git 历史：
 
 - 底座：`Qwen/Qwen2.5-1.5B-Instruct` 约 3,087,467,144 bytes，需从上游另行
   下载或合法镜像获取。
-- v12 适配器：`adapters/gtnh/adapter_model.safetensors` 约 73,911,112 bytes，
-  且为**非商业研究、学习和个人使用**许可；当前公开仓库不含该文件。
-- `adapter_config.json`、tokenizer 配套文件和训练指标同样不在此 bundle 中。
+- v12 适配器：`adapter_model.safetensors` 约 73,911,112 bytes（Release 资产），
+  且为**非商业研究、学习和个人使用**许可；Git 树不包含二进制权重。
+- `adapter_config.json`（Release 资产）记录 `Qwen/Qwen2.5-1.5B-Instruct`
+  底座与 LoRA 参数；tokenizer 配套文件和训练指标仍未包含。
 
 ### 4.2 大型知识快照未嵌入
 

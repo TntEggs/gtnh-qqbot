@@ -12,6 +12,11 @@
 > 原始 bundle 的 182 个可审计文本文件均已恢复校验，另附本模型卡；本仓库**不包含** Qwen 底座权重、v12
 > LoRA 权重、大型知识快照、真实 QQ/玩家数据或 API Key。代码为 MIT；Wiki、
 > 数据、底座和适配器是分层许可，不能把整个仓库当成单一 MIT 商业模型。
+>
+> v12 LoRA 适配器（`adapter_model.safetensors`、`adapter_config.json`）通过
+> [v0.1.0 Release](https://github.com/TntEggs/gtnh-qqbot/releases/tag/v0.1.0)
+> 单独发布，不进入 Git 历史；其许可为非商业研究、学习和个人使用，底座
+> `Qwen/Qwen2.5-1.5B-Instruct` 仍需从上游另行下载。
 
 ================================================================================
 GTNH Quest Diagnosis Bot
